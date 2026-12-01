@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tebak Kata - Masuk</title>
+<link rel="icon" href="aset/gambar/logo.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+<main class="login">
+  <section class="hero">
+    <div class="judul" aria-hidden="true">
+      <div class="baris"><span class="ubin">T</span><span class="ubin">E</span><span class="ubin">B</span><span class="ubin">A</span><span class="ubin">K</span></div>
+      <div class="baris"><span class="ubin">K</span><span class="ubin">A</span><span class="ubin">T</span><span class="ubin">A</span></div>
+    </div>
+    <h1 class="sr">Tebak Kata</h1>
+    <p>Tebak kata dari petunjuknya sebelum waktu dan nyawa habis.</p>
+  </section>
+
+  <form id="form-login" class="panel" novalidate>
+    <h2>Masuk</h2>
+    <div class="field">
+      <label for="username">Username</label>
+      <input id="username" type="text" maxlength="20" autocomplete="username">
+      <p class="error" id="err-username" role="alert"></p>
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password">
+      <p class="error" id="err-password" role="alert"></p>
+    </div>
+    <fieldset class="field">
+      <legend>Level</legend>
+      <div class="level">
+        <label><input type="radio" name="level" value="mudah" checked><span><b>Mudah</b>30 detik, 4 nyawa</span></label>
+        <label><input type="radio" name="level" value="sedang"><span><b>Sedang</b>25 detik, 3 nyawa,</span></label>
+        <label><input type="radio" name="level" value="sulit"><span><b>Sulit</b>20 detik, 3 nyawa,</span></label>
+      </div>
+    </fieldset>
+    <button class="btn" type="submit">Masuk dan main</button>
+    <p class="catatan">Login hanya simulasi di browser. Data tidak dikirim ke server.</p>
+  </form>
+</main>
+<script src="js/login.js"></script>
+</body>
+</html>

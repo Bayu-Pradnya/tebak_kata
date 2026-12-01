@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tebak Kata - Main</title>
+<link rel="icon" href="aset/gambar/logo.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<main class="game">
+  <header class="atas">
+    <img src="aset/gambar/logo.svg" alt="" width="36" height="36">
+    <p class="pemain"><span id="nama"></span> <span class="lencana" id="level"></span></p>
+    <button class="btn kecil kedua" id="suara" type="button" aria-pressed="true">Suara: Nyala</button>
+    <button class="btn kecil" id="keluar" type="button">Keluar</button>
+  </header>
+
+  <section class="status">
+    <p id="urut"></p>
+    <div id="timer" class="timer" role="timer"><b id="waktu">0</b> detik<div class="garis"><i id="bar"></i></div></div>
+    <div id="nyawa" class="nyawa"></div>
+  </section>
+
+  <section class="soal">
+    <p class="kategori" id="kategori"></p>
+    <p class="petunjuk" id="petunjuk"></p>
+    <div class="bungkus"><div id="ubin" class="ubin-baris" aria-live="polite"></div></div>
+    <p class="pesan" id="pesan" aria-live="polite"></p>
+  </section>
+
+  <section id="keyboard" class="keyboard" aria-label="Tombol huruf"></section>
+  <div class="alat-jawab">
+    <button class="btn kecil kedua" id="hapus" type="button">Hapus huruf</button>
+  </div>
+</main>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="kotak" role="dialog" aria-modal="true" aria-labelledby="judul-akhir">
+    <h2 id="judul-akhir"></h2>
+    <p id="ringkas"></p>
+    <dl>
+      <div><dt>Skor</dt><dd id="skor"></dd></div>
+      <div><dt>Kata benar</dt><dd id="benar"></dd></div>
+      <div><dt>Total waktu</dt><dd id="total"></dd></div>
+    </dl>
+    <div class="aksi">
+      <button class="btn" id="main-lagi" type="button">Main lagi</button>
+      <button class="btn kedua" id="keluar2" type="button">Keluar</button>
+    </div>
+  </div>
+</div>
+
+<audio id="musik" src="aset/audio/backsound.wav" loop preload="auto"></audio>
+
+<script src="js/words.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
