@@ -1,0 +1,16 @@
+:root{
+  --papan:#16343a; --papan-gelap:#0f2529; --panel:#1d434a;
+  --ubin:#e8c98e; --ubin-sisi:#b8975a; --tinta:#2a1f14;
+  --teks:#e8f1ef; --redup:#9db8b4; --benar:#8fd3a8; --bahaya:#ff6b4a;
+}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;background:var(--papan) url(../aset/gambar/pola-ubin.svg);color:var(--teks);
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.5}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.btn{font:inherit;font-weight:700;background:var(--ubin);color:var(--tinta);border:0;border-radius:8px;
+  padding:.75rem 1.25rem;cursor:pointer;box-shadow:0 3px 0 var(--ubin-sisi)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ubin-sisi)}
+.btn.kedua{background:transparent;color:var(--teks);box-shadow:inset 0 0 0 2px var(--redup)}
+.btn.kecil{padding:.4rem .9rem}
+:focus-visible{outline:3px solid var(--ubin);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

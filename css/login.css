@@ -1,0 +1,22 @@
+.login{max-width:960px;margin:0 auto;padding:2rem 1.25rem;min-height:100vh;display:grid;gap:2rem;align-items:center;grid-template-columns:1fr 1fr}
+.judul{display:grid;gap:8px;margin-bottom:1.25rem}
+.baris{display:flex;gap:8px}
+.ubin{width:clamp(44px,8vw,68px);aspect-ratio:1/1.1;display:grid;place-items:center;background:var(--ubin);color:var(--tinta);
+  border-radius:8px;box-shadow:0 4px 0 var(--ubin-sisi);font-size:clamp(1.6rem,4.5vw,2.6rem);font-weight:800}
+.hero p{color:var(--redup);max-width:30ch}
+.panel{background:var(--panel);border-radius:14px;padding:1.5rem;display:grid;gap:1rem}
+.panel h2{font-size:1.4rem}
+.field{border:0;padding:0;display:grid;gap:.3rem}
+label,legend{font-weight:600}
+input[type=text],input[type=password]{font:inherit;color:var(--teks);background:var(--papan-gelap);border:2px solid #3c6a70;border-radius:8px;padding:.65rem .8rem;width:100%}
+input[aria-invalid=true]{border-color:var(--bahaya)}
+.error{color:var(--bahaya);font-size:.9rem;min-height:1.2em}
+.level{display:grid;gap:.5rem}
+.level label{position:relative}
+.level input{position:absolute;opacity:0}
+.level span{display:block;border:2px solid #3c6a70;border-radius:8px;padding:.5rem .8rem;color:var(--redup);cursor:pointer}
+.level b{display:block;color:var(--teks)}
+.level input:checked+span{border-color:var(--ubin);background:var(--papan-gelap)}
+.level input:focus-visible+span{outline:3px solid var(--ubin);outline-offset:2px}
+.catatan{font-size:.85rem;color:var(--redup)}
+@media (max-width:760px){.login{grid-template-columns:1fr;gap:1.25rem;padding:1.25rem}}
